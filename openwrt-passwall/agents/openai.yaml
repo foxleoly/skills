@@ -1,0 +1,3 @@
+display_name: OpenWrt Passwall
+short_description: Operate and verify OpenWrt Passwall routing, DNS shunting, and node groups.
+default_prompt: Check an OpenWrt router, verify Passwall is installed and running, then test domestic/direct and proxy egress IPs.
